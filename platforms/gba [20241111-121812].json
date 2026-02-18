@@ -1,0 +1,160 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 1)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 2)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 3)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "[BIOS]",
+      "reason": "bios file",
+      "folder": "bios"
+    },
+    {
+      "pattern": "(Castlevania Advance Collection)",
+      "reason": "castlevania collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Debug Version)",
+      "reason": "debug",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Demo)",
+      "reason": "demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Evercade)",
+      "reason": "evercade",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Kiosk)",
+      "reason": "kiosk",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Kiosk, GameCube)",
+      "reason": "kiosk",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Mega Man Battle Network Legacy Collection)",
+      "reason": "mega man collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Nickelodeon Movies)",
+      "reason": "movie",
+      "folder": "movie"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Sample)",
+      "reason": "sample",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Switch Online)",
+      "reason": "switch online",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Test Program)",
+      "reason": "test program",
+      "folder": "program"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Virtual Console)",
+      "reason": "virtual console",
+      "folder": "alternative"
+    }
+  ],
+  "explicitlyAddGames": [
+    "4 Games on One Game Pak (Nicktoons) (USA).zip",
+    "4 Games on One Game Pak (Racing) (USA) (En,Fr,De,Es,It).zip"
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Nintendo Game Boy Advance] [20241111-121812]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "CN",
+    "DE",
+    "DK",
+    "ES",
+    "FR",
+    "GR",
+    "IT",
+    "JP",
+    "KR",
+    "NL",
+    "RU",
+    "TW",
+    "??"
+  ],
+  "ignoredProperties": [
+    "Vivendi"
+  ],
+  "notLanguages": [],
+  "notRegions": [
+    "(Soccer)"
+  ],
+  "platformName": "Nintendo Game Boy Advance",
+  "preferredProperties": [],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": [
+    "2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures (Europe) (Es,It+En,Es,It,Sv,Da).zip",
+    "2 Games in 1 - Finding Nemo + Finding Nemo - The Continuing Adventures (Europe) (Fr,Nl+Fr,De,Nl).zip",
+    "2 Games in 1 - Finding Nemo + The Incredibles (Europe) (Fr,Nl).zip",
+    "2 Games in 1 - SpongeBob SquarePants - SuperSponge + SpongeBob SquarePants - Battle for Bikini Bottom (Europe) (En+En,Fr,De).zip",
+    "Creatures (Europe) (En,Es,It).zip",
+    "King Kong - The Official Game of the Movie (Europe) (En,Sv,No,Da,Fi).zip",
+    "Polly Pocket! - Super Splash Island (USA) (DSI).zip",
+    "Scrabble Scramble! (Europe) (En,Fr,De,Es,It,Nl).zip"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "^^; (Japan",
+      "reason": "forbidden region",
+      "folder": "region_forbidden"
+    },
+    {
+      "pattern": "(Alt)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Arcade)",
+      "reason": "arcade",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "[b]",
+      "reason": "bad dump",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 1)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 2)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 3)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Capcom Town)",
+      "reason": "capcom town",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Castlevania Advance Collection)",
+      "reason": "castlevania collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Castlevania Anniversary Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Classic Mini, Switch Online)",
+      "reason": "classic mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Collection of Mana)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Contra Anniversary Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Demo)",
+      "reason": "demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Disney Classic Games)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Enhancement Chip)",
+      "reason": "enhancement chip",
+      "folder": "hardware"
+    },
+    {
+      "pattern": "(GameCube)",
+      "reason": "gamecube",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Mega Man X Legacy Collection)",
+      "reason": "mega man x legacy collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Original Translation, Switch)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Piko Interactive)",
+      "reason": "piko interactive",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Possible Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(RCG Translation, Switch)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sample)",
+      "reason": "sample",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Steam)",
+      "reason": "steam",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Switch)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Switch Online)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Tech Demo)",
+      "reason": "tech demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(The Cowabunga Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Virtual Console)",
+      "reason": "virtual console",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Virtual Console, Classic Mini, Switch Online)",
+      "reason": "classic mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Virtual Console, Switch Online)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Wii)",
+      "reason": "wii",
+      "folder": "alternative"
+    }
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Super Nintendo Entertainment System and Super Famicom] [20240420-173847]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "BR",
+    "CA",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "HK",
+    "IT",
+    "JP",
+    "KR",
+    "LA",
+    "NL",
+    "SC",
+    "SE",
+    "TW",
+    "??"
+  ],
+  "ignoredProperties": [
+    "A8FE",
+    "Competition Cart",
+    "Competition Cart, Nintendo Power mail-order",
+    "Darius Cozmic Collection",
+    "Limited Run Games",
+    "QUByte Classics",
+    "Retro-Bit",
+    "SNS-NA",
+    "Strictly Limited Games"
+  ],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Super Nintendo Entertainment System / Super Famicom",
+  "preferredProperties": [],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": [
+    "Darius Twin (World) (Ja) (Darius Cozmic Collection).zip",
+    "FIFA - Road to World Cup 98 (Europe) (En,Fr,De,Es,It,Sv) (A8FP).zip",
+    "Tecmo Super NBA Basketball (USA) (SNS-XM).zip",
+    "Tintin in Tibet (Europe) (En,Es,Sv).zip"
+  ]
+}

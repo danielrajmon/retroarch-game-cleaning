@@ -1,0 +1,240 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "(Alpha)",
+      "reason": "alpha",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Alt)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 1)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 2)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 3)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "[BIOS]",
+      "reason": "bios file",
+      "folder": "bios"
+    },
+    {
+      "pattern": "(Castlevania Anniversary Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Contra Anniversary Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Cowabunga Collection, The)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Demo)",
+      "reason": "demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Disney Classic Games)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(EASN)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Genesis Mini)",
+      "reason": "megadrive mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Genesis Mini, Mega Drive Mini)",
+      "reason": "megadrive mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Lock-on Combination)",
+      "reason": "lock-on combination",
+      "folder": "hardware"
+    },
+    {
+      "pattern": "(Mega Drive Mini 2, Genesis Mini 2)",
+      "reason": "megadrive mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Mega Drive Mini)",
+      "reason": "megadrive mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Mega Drive Mini 2)",
+      "reason": "megadrive mini",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(J-Cart)",
+      "reason": "custom chip",
+      "folder": "hardware"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Program)",
+      "reason": "program",
+      "folder": "program"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Retro-Bit)",
+      "reason": "retro-bit",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Sample)",
+      "reason": "sample",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Sega 3D Classics Collection)",
+      "reason": "sega 3d classics collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sega Ages)",
+      "reason": "sega ages",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sega Channel)",
+      "reason": "sega channel",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(SEGA Classic Collection)",
+      "reason": "sega classic collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sega Smash Pack 2)",
+      "reason": "smash pack",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sega Smash Pack)",
+      "reason": "smash pack",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sonic Classic Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Switch Online)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Virtual Console)",
+      "reason": "virtal console",
+      "folder": "alternative"
+    }
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Sega - Mega Drive - Genesis] [20240421-213646]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "AR",
+    "AS",
+    "BR",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "HK",
+    "JP",
+    "KR",
+    "MX",
+    "RU",
+    "SE",
+    "TW",
+    "??"
+  ],
+  "ignoredProperties": [
+    "Ballistic",
+    "Darius Cozmic Collection",
+    "EA Sports",
+    "Evercade",
+    "F-205",
+    "HeartBeat Catalyst",
+    "MDSTEE13",
+    "Sega",
+    "Sega Gopher",
+    "Sega Reactor",
+    "Sonic Mega Collection",
+    "Spectrum HoloByte",
+    "Taito",
+    "Tengen"
+  ],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Sega - Mega Drive - Genesis",
+  "preferredProperties": [
+    "Final Cut",
+    "Re-release",
+    "RR206",
+    "October, 1995"
+  ],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": []
+}

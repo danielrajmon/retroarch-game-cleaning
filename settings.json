@@ -1,0 +1,12 @@
+{
+  "platforms": [
+    "platforms/atari2600 [20240417-234521].json",
+    "platforms/gb [20240423-003816].json",
+    "platforms/gba [20241111-121812].json",
+    "platforms/gbc [20240423-010532].json",
+    "platforms/megadrive [20240421-213646].json",
+    "platforms/n64 [20241030-123922].json",
+    "platforms/sms [20240308-010656].json",
+    "platforms/snes [20240420-173847].json"
+  ]
+}

@@ -1,0 +1,1 @@
+A project for cleaning up No-Intro, TOSEC and Redump sets by getting rid of unwanted regions, duplicates, demos, etc.

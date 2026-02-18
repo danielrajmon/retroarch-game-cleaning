@@ -1,0 +1,109 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 1)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 2)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "[BIOS]",
+      "reason": "bios file",
+      "folder": "bios"
+    },
+    {
+      "pattern": "(Demo)",
+      "reason": "demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 3)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Sample)",
+      "reason": "sample",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Switch)",
+      "reason": "switch",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    }
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Nintendo Game Boy Color] [20240423-010532]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "BR",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "HK",
+    "IT",
+    "JP",
+    "KR",
+    "NL",
+    "TW",
+    "UK",
+    "??"
+  ],
+  "ignoredProperties": [
+    "AZTP",
+    "Limited Run Games",
+    "SGB Enhanced"
+  ],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Nintendo Game Boy Color",
+  "preferredProperties": [
+    "GB Compatible",
+    "Rumble Version"
+  ],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": [
+    "John Romero's Daikatana (Europe) (Fr,De,Es).zip",
+    "Thunderbirds (Europe) (En,Fr,De,Es,It).zip",
+    "Tweenies - Doodles' Bones (Europe) (En,Nl,Sv,No,Da).zip"
+  ]
+}

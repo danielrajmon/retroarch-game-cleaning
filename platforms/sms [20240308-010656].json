@@ -1,0 +1,26 @@
+{
+  "exclusionRules": [],
+  "folder": "C:/Users/danie/ROMS/no-intro [Sega - Master System - Mark III] [20240308-010656]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "BR",
+    "HK",
+    "JP",
+    "KR",
+    "PT",
+    "TW",
+    "??"
+  ],
+  "ignoredProperties": [],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Sega - Master System - Mark III",
+  "preferredProperties": [],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": []
+}

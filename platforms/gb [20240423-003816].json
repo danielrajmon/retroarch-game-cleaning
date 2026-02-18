@@ -1,0 +1,144 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 1)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 2)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "[BIOS]",
+      "reason": "bios file",
+      "folder": "bios"
+    },
+    {
+      "pattern": "(Castlevania Anniversary Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Collection of Mana)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Collection of SaGa)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Contra Anniversary Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Cowabunga Collection, The)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Disney Classic Games)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Limited Run Games)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Possible Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 3)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(QUByte Classics)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Retro Collection)",
+      "reason": "collection",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Sample)",
+      "reason": "sample",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    }
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Nintendo Game Boy] [20240423-003816]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "CA",
+    "CN",
+    "DE",
+    "ES",
+    "FR",
+    "HK",
+    "IT",
+    "JP",
+    "SE",
+    "TW",
+    "??"
+  ],
+  "ignoredProperties": [
+    "CGB+SGB Enhanced",
+    "Majesco",
+    "Mindscape",
+    "SGB Enhanced"
+  ],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Nintendo Game Boy",
+  "preferredProperties": [],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": [
+    "Cool Hand (Europe) (Fr,De).zip",
+    "Tintin in Tibet (Europe) (En,Es,It,Sv) (SGB Enhanced).zip"
+  ]
+}

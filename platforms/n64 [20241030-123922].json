@@ -1,0 +1,124 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "(Add-on)",
+      "reason": "addon",
+      "folder": "hardware"
+    },
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 1)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Beta 2)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "[BIOS]",
+      "reason": "bios file",
+      "folder": "bios"
+    },
+    {
+      "pattern": "(Debug)",
+      "reason": "debug",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Demo)",
+      "reason": "demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(GameCube)",
+      "reason": "gamecube",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(GameCube, Zelda Collection)",
+      "reason": "gamecube edition",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(LodgeNet)",
+      "reason": "lodgenet",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Switch Online)",
+      "reason": "switch online",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Test Program)",
+      "reason": "test program",
+      "folder": "program"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Wii Virtual Console)",
+      "reason": "virtual console",
+      "folder": "alternative"
+    }
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Nintendo 64] [20241030-123922] [BigEndian]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "AS",
+    "BR",
+    "DE",
+    "ES",
+    "FR",
+    "IT",
+    "JP",
+    "??"
+  ],
+  "ignoredProperties": [
+    "Shindou Edition"
+  ],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Nintendo 64",
+  "preferredProperties": [],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": [
+    "Wide-Boy64 AGB (World) (v0.02c).zip",
+    "Wide-Boy64 AGB (World) (v0.04c).zip",
+    "Wide-Boy64 CGB (World) (v1.02).zip"
+  ]
+}

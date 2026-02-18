@@ -1,0 +1,91 @@
+{
+  "exclusionRules": [
+    {
+      "pattern": "(Alt)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Audio Tapes)",
+      "reason": "program",
+      "folder": "program"
+    },
+    {
+      "pattern": "(Activision Anthology - Remix Edition)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Atari Anthology)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Beta)",
+      "reason": "beta",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Demo)",
+      "reason": "demo",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Pirate)",
+      "reason": "pirate",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(PROPER 12K)",
+      "reason": "alternative",
+      "folder": "alternative"
+    },
+    {
+      "pattern": "(Proto)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 1)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Proto 2)",
+      "reason": "prototype",
+      "folder": "unreleased"
+    },
+    {
+      "pattern": "(Unl)",
+      "reason": "unreleased",
+      "folder": "unreleased"
+    }
+  ],
+  "folder": "C:/Users/danie/ROMS/no-intro [Atari 2600] [20240417-234521]",
+  "forbiddenLanguages": [],
+  "forbiddenRegions": [
+    "BR",
+    "CA",
+    "DE",
+    "FR",
+    "JP",
+    "??"
+  ],
+  "ignoredProperties": [
+    "Robert A. Tokar"
+  ],
+  "notLanguages": [],
+  "notRegions": [],
+  "platformName": "Atari 2600",
+  "preferredProperties": [
+    "Bit Corporation",
+    "Enhanced Edition"
+  ],
+  "regionPreferenceOrder": [
+    "WW",
+    "US",
+    "EU",
+    "AU"
+  ],
+  "skippedFiles": []
+}
